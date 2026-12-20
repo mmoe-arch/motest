@@ -1,0 +1,13 @@
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Operating-system metadata
+.DS_Store
+._*
+Thumbs.db
+
+# Local logs and temporary files
+*.log
+*.tmp

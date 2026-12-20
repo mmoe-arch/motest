@@ -134,7 +134,11 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .spot-area { color: #989e97; font-size: 9px; }
 .spot-card h2 { margin: 8px 0 5px; font-size: 15px; font-weight: 600; line-height: 1.5; }
 .spot-description { min-height: 47px; margin: 0; color: #7d857d; font-size: 10px; line-height: 1.75; }
-.spot-link { width: fit-content; margin-top: 6px; color: #617c66; font-size: 9px; text-decoration: none; }
+.spot-keywords { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 7px; }
+.spot-keyword { padding: 3px 6px; border-radius: 12px; color: #69766b; background: #f0f3ed; font-size: 8px; line-height: 1.4; }
+.spot-weather-profile { color: #765f4f; background: #f7f0e9; }
+.spot-links { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; }
+.spot-link { width: fit-content; color: #617c66; font-size: 9px; text-decoration: none; }
 .spot-link:hover { color: var(--green-deep); text-decoration: underline; }
 .recommendation-reason { display: flex; gap: 5px; margin: 10px 0; padding: 8px 9px; border-radius: 6px; color: #637966; background: #f1f5ee; font-size: 9px; line-height: 1.65; }
 .recommendation-reason span { color: #9ba979; }
